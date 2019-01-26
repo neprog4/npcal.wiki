@@ -76,3 +76,4 @@ If DOM element isn't calendar made by this script, setDate(newDate) will do noth
 
 Screenshot
 
+![screenshot](https://github.com/neprog4/npcal/blob/master/screenshot.png)
